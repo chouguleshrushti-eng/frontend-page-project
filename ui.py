@@ -32,4 +32,4 @@ if "prediction" in st.session_state:
     result = st.session_state["prediction"]
     st.metric("Estimated churn probability", f"{result['churn_probability']:.1%}")
     st.write("Predicted churn:", result["prediction"])
-    st.caption("Classroom model. Use actual outcomes to evaluate predictions.")
+    st.caption("Classroom model. Use actual outcomes to evaluate predictions.") 
